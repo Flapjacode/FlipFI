@@ -1,0 +1,14 @@
+App(
+    appid="c3_ghost",
+    name="C3 Ghost",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="c3_ghost_app",
+    requires=["gui", "notification"],
+    stack_size=2 * 1024,
+    fap_category="GPIO",
+    fap_description="ESP32-C3 WiFi pentest toolkit UI controller",
+    fap_version=(1, 0),
+    fap_icon="images/c3_ghost_10px.png",
+    targets=["f7"],
+    sources=["c3_ghost.c"],
+)
